@@ -1,1 +1,1 @@
-- [Landing Page](https://github.com/cvn-intern-2020/YumYum/wiki/Landing-Page)
+- [Landing Page](https://github.com/hieptien0512/practice/wiki/Landing-Page)
