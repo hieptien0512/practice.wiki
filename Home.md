@@ -1,6 +1,6 @@
 Welcome to the practice wiki!
 - [Home](https://github.com/cvn-intern-2020/YumYum/wiki)
-- [Techstack](https://github.com/cvn-intern-2020/YumYum/wiki/Techstack)
+- [Techstack](https://https://github.com/hieptien0512/practice/wiki/Techstack)
 - [Database](https://github.com/cvn-intern-2020/YumYum/wiki/Database)
 - [Initialize Guide](https://github.com/cvn-intern-2020/YumYum/blob/master/README.md)
 - [Specifications](https://github.com/cvn-intern-2020/YumYum/wiki/Specifications)
