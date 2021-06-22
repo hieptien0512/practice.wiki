@@ -2,7 +2,7 @@
 # Summary
 Landing page is the default page when you access to Survey Tool
 
-![landing](https://user-images.githubusercontent.com/68257921/122907095-fe40d800-d37c-11eb-9605-ad5b8e5c96af.png)
+![landing](https://user-images.githubusercontent.com/68257921/122908401-46142f00-d37e-11eb-83cc-60a87cbfe62d.png)
 
 
 # Item List
