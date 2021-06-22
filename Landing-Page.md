@@ -2,7 +2,7 @@
 # Summary
 Landing page is the default page when you access to YUMYUM
 
-![landing](https://user-images.githubusercontent.com/68257921/89253752-af486200-d647-11ea-927e-185084669479.png)
+![landing]()
 
 
 # Item List
