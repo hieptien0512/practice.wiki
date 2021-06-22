@@ -1,15 +1,13 @@
 
 # Summary
-Landing page is the default page when you access to YUMYUM
+Landing page is the default page when you access to Survey Tool
 
 ![landing]()
 
 
 # Item List
 1. Login Button
-2. Signup Button
-3. Start Ordering Button
-4. YumYum Logo
+
 
 # Operations
 - When users access this page:
@@ -17,12 +15,7 @@ Landing page is the default page when you access to YUMYUM
   - There are 3 button: Start ordering, Login and Sign Up
 - When users click on item 1:
   - Users will be redirected to Login Page
-- When users click on item 2:
-  - Users will be redirected to Sign Up Page
-- When users click on item 3:
-  - Users will be redirected to Login Page (Same as item 1)
-- When users click on item 4:
-  - Users will be redirected to Landing Page again
+
 
 # Internal specification
 ## Parameters of request
