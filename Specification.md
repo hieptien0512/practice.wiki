@@ -1,1 +1,1 @@
-Spec
+- [Landing Page](https://github.com/cvn-intern-2020/YumYum/wiki/Landing-Page)
