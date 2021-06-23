@@ -1,5 +1,5 @@
 # Purpose
-* Sign in into the website to be able to use its services.
+* Sign in into the Survey Tool website to be able to use its services.
 
 # Endpoint
 * POST /Login_Controller.php
