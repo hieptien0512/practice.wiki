@@ -26,7 +26,7 @@ Sign Up Page is the page where new users can register a new account to use Surve
 
 ## Parameters of request
 * GET /
-* POST /api/auth/signup
+* POST /Input_User_Controller.php
 
 | Change type | Parameters | Value  | Note                 |
 |-------------|------------|--------|----------------------|
