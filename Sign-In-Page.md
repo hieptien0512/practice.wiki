@@ -12,7 +12,7 @@ Sign In Page is the page where users start logging in to use Survey Tool.
 
 ## Operations
 - When users click on item 3:
-  - Item-1,2: The system check if value valid [Return](https://github.com/hieptien0512/practice/wiki/Sign-In-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-In-Page/_edit#throws)
+  - Item-1,2: The system check if value valid [Return](https://github.com/hieptien0512/practice/wiki/Sign-In-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-In-Page#throws)
 - When users click on item 4:
   - Users will be redirected to Sign Up Page
 - When users click on item 5:
