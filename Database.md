@@ -14,7 +14,7 @@
 ## Survey
 |  Field |Description   |
 |---|---|
-| _id  | userID created automatically autoincrement  |
+| _id  | surveyID created automatically autoincrement  |
 | user_id | reference to id in user table |
 |  name | survey's name  |
 |  description| survey's description  |
@@ -23,19 +23,19 @@
 ## Survey_Question
 |  Field |Description   |
 |---|---|
-| _id  | userID created automatically autoincrement  |
+| _id  | questionID created automatically autoincrement  |
 |  survey_id | reference to id in survey table  |
 |  question|  question contain |
 ## Survey_Question_Answer
 |  Field |Description   |
 |---|---|
-| _id  | userID created automatically autoincrement  |
+| _id  | answerID created automatically autoincrement  |
 |  survey_id | reference to id in Survey_Question table  |
 |  answer|  answer contain |
 ## Survey_Answer_User
 |  Field |Description   |
 |---|---|
-| _id  | userID created automatically autoincrement  |
+| _id  | userAnswerID created automatically autoincrement  |
 | user_id | reference to id in user table |
 |  survey_id | reference to id in Survey table  |
 |  survey_question_id | reference to id in Survey_Question table  |
