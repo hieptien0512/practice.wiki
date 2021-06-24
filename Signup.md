@@ -13,7 +13,7 @@
 | Add         | phone      | String | Phone number of user |
 
 # Returns
-- Returns success create user (password is hashed before sending to the server). 
+- Returns success create user (password is hashed before record in to DB). 
 
   - Status code: 200
 
