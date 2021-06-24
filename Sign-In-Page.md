@@ -11,11 +11,8 @@ Sign In Page is the page where users start logging in to use Survey Tool.
 - Item-5: Survey tool logo
 
 ## Operations
-- When user access this page:
-  - Users fill in two fields `Email` and `Password` if they want to log in.
 - When users click on item 3:
-  - Item-1-Error: The system check if the `Email` in Item-1 exists or is valid, if not error will pop up.
-  - Item-2-Error: The system check if the `Password` in Item-2 is valid and correct or not, if not error will pop up.
+  - Item-1,2: The system check if value valid [Return](https://github.com/hieptien0512/practice/wiki/Sign-In-Page/_edit#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-In-Page/_edit#throws)
 - When users click on item 4:
   - Users will be redirected to Sign Up Page
 - When users click on item 5:
@@ -35,20 +32,59 @@ Sign In Page is the page where users start logging in to use Survey Tool.
 ## Restrictions
 - Email field: must be a valid email and cannot be all white space, is required and the max length is 40.
 - Password field: must be between 6 and 50 characters, is required.
+# Returns
+* Return session contains the id and name of the user who has just signed in.
+  - Status code: 200
 
-## Checklist
-- Email are all white space: The website will reload and display the error message. Example: "Email not allow all are white space".
+| Parameters          | Value  | Note                                                          | Example                                     |
+|---------------------|--------|---------------------------------------------------------------|---------------------------------------------|
+| $SESSION[user_id]   | String | A string contain id of user                                   | "3"                                         |
 
-| Email   | Password | Expectation response               |
-|---------|----------|------------------------------------|
-| Empty   | Empty    | Ask user to fill in Email          |
-| Empty   | Any      | Ask user to fill in Email          |
-| Valid   | Empty    | Ask user to fill in Password       |
-| Invalid | Invalid  | Announce that Email is invalid     |
-| Invalid | Valid    | Announce that Email is invalid     |
-| Valid   | Invalid  | Announce that Password is invalid  |
-| Valid   | Valid    | Redirect to Main Page              |
+# Throws
+- Error-1: The password sent is incorrect
 
-- Empty: Leave the field empty.
-- Invalid: `Email` or `Password` which not following format. 
-- Valid: An right formatted `Email` or `Password`
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that user entered an incorrect password                   | "Password incorrect"|
+
+- Error-2: The email has not been registered yet
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Email does not exist"|
+
+- Error-3: Email and password is undefined
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Please enter all fields required: email, password"|
+
+- Error-4: Email and password is empty
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Email is empty"|
+
+- Error-5: Email more than 40 character
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Email is longer than ${EMAIL_MAX_LENGTH} characters"|
+
+- Error-6: Password more than 50 character
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Password is longer than ${PASSWORD_MAX_LENGTH} characters"|
