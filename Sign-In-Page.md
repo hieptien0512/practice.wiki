@@ -24,7 +24,7 @@ Sign In Page is the page where users start logging in to use Survey Tool.
 # Technical Specifications
 
 ## Parameters of request
-- GET /
+- GET /Login_Controller.php
 - POST /Login_Controller.php
 
 | Change type | Parameters | Value  | Note             |
