@@ -12,13 +12,8 @@ Sign Up Page is the page where new users can register a new account to use Surve
 - Item-6: Logo  Tool
 
 ## Operations
-- When users access this page:
-  - Users fill in four fields `Email`, `Password`, `Name`, `Phone`.
 - When users click on item 5:
-  - Item-1-Error: The system checks if the `Email` in Item-1 valid or not, if not error will pop up.
-  - Item-2-Error: The system checks if the `Password` in Item-2 has been entered meets the requirements or not, if not error will pop up.
-  - Item-3-Error: The system checks if the `Name` in Item-3 has been entered or not, if not error will pop up.
-  - Item-4-Error: The system checks if the `Phone` in Item-4 has been entered and meets the requirements or not, if not error will pop up.
+  - Item-1,2,3,4: system check if valid format, if not [Checklist](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page/_edit#checklist)
 - When users click on item 6:
   - Users will be redirected to Landing Page.
 
@@ -35,10 +30,6 @@ Sign Up Page is the page where new users can register a new account to use Surve
 | Add         | name       | String | Name of user         |
 | Add         | phone      | String | Phone number of user |
 
-## Restriction
-* Phone Number Field: all characters are numbers and are 10 in length.
-* Name Field: is required and the max length is 40.
-* Name, phone and email cannot be all white space.
 ## Checklist
 * Email field: must be a valid email (example: abc@example.com), is required and the max length is 40.
 * Invalid email: The website will reload and display the message: "Invalid email".
@@ -46,7 +37,10 @@ Sign Up Page is the page where new users can register a new account to use Surve
 * Password Field: must be between 6 and 50 characters, is required.
 * Password too short: The website will reload and display the message: "Password must be 6 character at least".
 * Password too long: The website will reload and display the message: "Password must be 50 character at max".
+* Name too long: The website will reload and display the message: "Name must be 40 character at max".
+* Phone Number Field: all characters are numbers and are 10 in length.
 * Invalid phone number: The website will reload and display the message: "Phone number must be 10 number".
 * Blank in any field: The website will reload and display the error message. Example: "Email is empty".
+* Name, phone and email cannot be all white space.
 * Name phone or email are all white space: The website will reload and display the error message. Example: "Name cannot be all white space".
 
