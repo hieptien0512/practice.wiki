@@ -1,8 +1,5 @@
 - [Database](https://github.com/hieptien0512/practice/wiki/Database)
 - [Specification](https://github.com/hieptien0512/practice/wiki/Specification)
-  - Front-end
-    - [Landing Page](https://github.com/hieptien0512/practice/wiki/Landing-Page)
-    - [Sign Up Page](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page)
-    - [Sign In Page](https://github.com/hieptien0512/practice/wiki/Sign-In-Page)
-  - Back-end
-    - [Signin](https://github.com/hieptien0512/practice/wiki/Signin)
+  - [Landing Page](https://github.com/hieptien0512/practice/wiki/Landing-Page)
+  - [Sign Up Page](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page)
+  - [Sign In Page](https://github.com/hieptien0512/practice/wiki/Sign-In-Page)
