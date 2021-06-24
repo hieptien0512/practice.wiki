@@ -13,7 +13,7 @@ Sign Up Page is the page where new users can register a new account to use Surve
 
 ## Operations
 - When users click on item 5:
-  - Item-1,2,3,4: system check if valid format [Return](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page/_edit#throws)
+  - Item-1,2,3,4: system check if valid format [Return](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page#throws)
 - When users click on item 6:
   - Users will be redirected to Landing Page.
 
