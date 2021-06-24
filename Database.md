@@ -15,7 +15,7 @@
 |  Field |Description   |
 |---|---|
 | _id  | surveyID created automatically autoincrement  |
-| user_id | reference to id in user table |
+| user_id | reference to id in User table |
 |  name | survey's name  |
 |  description| survey's description  |
 |  status| survey open or not |
@@ -24,7 +24,7 @@
 |  Field |Description   |
 |---|---|
 | _id  | questionID created automatically autoincrement  |
-|  survey_id | reference to id in survey table  |
+|  survey_id | reference to id in Survey table  |
 |  question|  question contain |
 ## Survey_Question_Answer
 |  Field |Description   |
