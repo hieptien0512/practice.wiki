@@ -36,15 +36,16 @@ Sign Up Page is the page where new users can register a new account to use Surve
 | Add         | phone      | String | Phone number of user |
 
 ## Restriction
-* Email field: must be a valid email (example: abc@example.com), is required and the max length is 40.
-* Password Field: must be between 6 and 50 characters, is required.
 * Phone Number Field: all characters are numbers and are 10 in length.
 * Name Field: is required and the max length is 40.
 * Name, phone and email cannot be all white space.
 ## Checklist
-* Duplicate registration email: The website will reload and display the message: "Duplicate email!".
-* Password too short: The website will reload and display the message: "Password must be 6 character at least".
+* Email field: must be a valid email (example: abc@example.com), is required and the max length is 40.
 * Invalid email: The website will reload and display the message: "Invalid email".
+* Duplicate registration email: The website will reload and display the message: "Duplicate email!".
+* Password Field: must be between 6 and 50 characters, is required.
+* Password too short: The website will reload and display the message: "Password must be 6 character at least".
+* Password too long: The website will reload and display the message: "Password must be 50 character at max".
 * Invalid phone number: The website will reload and display the message: "Phone number must be 10 number".
 * Blank in any field: The website will reload and display the error message. Example: "Email is empty".
 * Name phone or email are all white space: The website will reload and display the error message. Example: "Name cannot be all white space".
