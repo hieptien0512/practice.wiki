@@ -13,7 +13,7 @@ Sign Up Page is the page where new users can register a new account to use Surve
 
 ## Operations
 - When users click on item 5:
-  - Item-1,2,3,4: system check if valid format, if not [Checklist](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page/_edit#checklist)
+  - Item-1,2,3,4: system check if valid format [Return](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page/_edit#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page/_edit#throws)
 - When users click on item 6:
   - Users will be redirected to Landing Page.
 
@@ -29,18 +29,74 @@ Sign Up Page is the page where new users can register a new account to use Surve
 | Add         | password   | String | Password of user     |
 | Add         | name       | String | Name of user         |
 | Add         | phone      | String | Phone number of user |
+# Returns
+- Returns success create user (password is hashed before record in to DB). 
 
-## Checklist
-* Email field: must be a valid email (example: abc@example.com), is required and the max length is 40.
-* Invalid email: The website will reload and display the message: "Invalid email".
-* Duplicate registration email: The website will reload and display the message: "Duplicate email!".
-* Password Field: must be between 6 and 50 characters, is required.
-* Password too short: The website will reload and display the message: "Password must be 6 character at least".
-* Password too long: The website will reload and display the message: "Password must be 50 character at max".
-* Name too long: The website will reload and display the message: "Name must be 40 character at max".
-* Phone Number Field: all characters are numbers and are 10 in length.
-* Invalid phone number: The website will reload and display the message: "Phone number must be 10 number".
-* Blank in any field: The website will reload and display the error message. Example: "Email is empty".
-* Name, phone and email cannot be all white space.
-* Name phone or email are all white space: The website will reload and display the error message. Example: "Name cannot be all white space".
+  - Status code: 200
+
+
+## Throws
+- Error-1: Returns the error message if the email is duplicated.
+
+  - Status code: 400
+
+ Parameters | Value  | Note                 |
+ -----------|--------|----------------------|
+ message    | String | "Duplicate email!"   |
+
+- Error-2: Email, name, phone, password is undefined
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Please enter all fields required: name, phone, email and password"|
+
+- Error-3: Email, name, phone not allow all white space or empty
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Name is empty"|
+
+- Error-4: Name can not be more than 40 character
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Name is longer than ${NAME_MAX_LENGTH} characters"|
+
+- Error-5: Phone must be 10 numeric
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Phone is invalid"|
+
+- Error-6: Email can not be more than 40 character
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Email is longer than ${EMAIL_MAX_LENGTH} characters"|
+
+- Error-7: Password can not be more than 50 character
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Password is longer than ${PASSWORD_MAX_LENGTH} characters"|
+
+- Error-8: Password is shorter than 6 character
+
+  - Status code: 400
+
+| Parameters | Value  | Note                                                                                              | Example |
+|------------|--------|---------------------------------------------------------------------------------------------------|---------|
+| message    | String | A string that indicates a error message that the email was not registered                         |"Password is shorter than ${PASSWORD_MIN_LENGTH} characters"|
 
