@@ -36,13 +36,8 @@ Sign Up Page is the page where new users can register a new account to use Surve
 # Returns
 - Returns success create user (password is hashed before record in to DB). 
 
-  - Status code: 200
-
-
 ## Throws
 - Error-1: Returns the error message if the email is duplicated.
-
-  - Status code: 400
 
  Parameters | Value  | Note                 |
  -----------|--------|----------------------|
@@ -50,15 +45,11 @@ Sign Up Page is the page where new users can register a new account to use Surve
 
 - Error-2: Email, name, phone, password is undefined
 
-  - Status code: 400
-
 | Parameters | Value  | Note                                                                                              | Example |
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
 | message    | String | A string that indicates a error message that the email was not registered                         |"Please enter all fields required: name, phone, email and password"|
 
 - Error-3: Email, name, phone not allow all white space or empty
-
-  - Status code: 400
 
 | Parameters | Value  | Note                                                                                              | Example |
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
@@ -66,15 +57,11 @@ Sign Up Page is the page where new users can register a new account to use Surve
 
 - Error-4: Name can not be more than 40 character
 
-  - Status code: 400
-
 | Parameters | Value  | Note                                                                                              | Example |
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
 | message    | String | A string that indicates a error message that the email was not registered                         |"Name is longer than ${NAME_MAX_LENGTH} characters"|
 
 - Error-5: Phone must be 10 numeric
-
-  - Status code: 400
 
 | Parameters | Value  | Note                                                                                              | Example |
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
@@ -82,23 +69,17 @@ Sign Up Page is the page where new users can register a new account to use Surve
 
 - Error-6: Email can not be more than 50 character
 
-  - Status code: 400
-
 | Parameters | Value  | Note                                                                                              | Example |
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
 | message    | String | A string that indicates a error message that the email was not registered                         |"Email is longer than ${EMAIL_MAX_LENGTH} characters"|
 
 - Error-7: Password can not be more than 50 character
 
-  - Status code: 400
-
 | Parameters | Value  | Note                                                                                              | Example |
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
 | message    | String | A string that indicates a error message that the email was not registered                         |"Password is longer than ${PASSWORD_MAX_LENGTH} characters"|
 
 - Error-8: Password is shorter than 6 character
-
-  - Status code: 400
 
 | Parameters | Value  | Note                                                                                              | Example |
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
