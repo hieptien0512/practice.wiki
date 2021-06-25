@@ -1,20 +1,24 @@
 # Summary
 Sign Up Page is the page where new users can register a new account to use Survey Tool services.
 
-![signuppage](https://user-images.githubusercontent.com/68257921/123033903-bf5d6180-d412-11eb-913c-71767f3ca42a.png)
+![signuppage](https://user-images.githubusercontent.com/68257921/123360839-307a5180-d598-11eb-9332-6d30e8bb2c43.png)
 
 ## Item List
 - Item-1: Email Field
 - Item-2: Password Field
 - Item-3: Name Field
 - Item-4: Phone Number Field
-- Item-5: Sign Up Button
-- Item-6: Logo  Tool
+- Item-5: Error Field
+- Item-6: Sign Up Button
+- Item-7: Already have account? field
+- Item-8: Logo  Tool
 
 ## Operations
-- When users click on item 5:
-  - Item-1,2,3,4: system check if valid format [Return](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page#throws)
 - When users click on item 6:
+  - Item-1,2,3,4: system check if valid format [Return](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page#throws) and Item-5 will show the error.
+- When users click on item 7:
+  - Users will be redirected to Sign In Page.
+- When users click on item 8:
   - Users will be redirected to Landing Page.
 
 # Technical Specifications
