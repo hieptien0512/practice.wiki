@@ -32,7 +32,7 @@
 | _id  | answerID created automatically autoincrement  |
 |  question_id | reference to id in Question table  |
 |  answer|  answer contain |
-| create_time | for order choice by time |
+| create_time | for ordering choices by time |
 ## User_Answer
 |  Field |Description   |
 |---|---|
