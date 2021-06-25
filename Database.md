@@ -1,4 +1,4 @@
-![ERD](https://user-images.githubusercontent.com/68257921/123354287-85fd3100-d58d-11eb-8ce4-f085f93ff854.png)
+![ERD](https://user-images.githubusercontent.com/68257921/123354674-4c78f580-d58e-11eb-9f94-0e43c60a24b0.png)
 
 
 # Collection
