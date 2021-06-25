@@ -30,7 +30,7 @@
 |  Field |Description   |
 |---|---|
 | _id  | answerID created automatically autoincrement  |
-|  survey_id | reference to id in Question table  |
+|  question_id | reference to id in Question table  |
 |  answer|  answer contain |
 | create_time | for order choice by time |
 ## User_Answer
