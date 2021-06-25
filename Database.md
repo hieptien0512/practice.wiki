@@ -1,4 +1,4 @@
-![ERD](https://user-images.githubusercontent.com/68257921/123237658-0bd69900-d508-11eb-84e0-90118352e89d.png)
+![ERD](https://user-images.githubusercontent.com/68257921/123354287-85fd3100-d58d-11eb-8ce4-f085f93ff854.png)
 
 
 # Collection
@@ -25,12 +25,14 @@
 | _id  | questionID created automatically autoincrement  |
 |  survey_id | reference to id in Survey table  |
 |  question|  question contain |
+| order | autoincrement 1 to 10 for order question|
 ## Choice
 |  Field |Description   |
 |---|---|
 | _id  | answerID created automatically autoincrement  |
 |  survey_id | reference to id in Survey_Question table  |
 |  answer|  answer contain |
+| create_time | for order choice by time |
 ## User_Answer
 |  Field |Description   |
 |---|---|
