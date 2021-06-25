@@ -1,4 +1,4 @@
-![ERD](https://user-images.githubusercontent.com/68257921/123354674-4c78f580-d58e-11eb-9f94-0e43c60a24b0.png)
+![ERD](https://user-images.githubusercontent.com/68257921/123357649-20f90980-d594-11eb-9c7f-2152eab91d85.png)
 
 
 # Collection
@@ -32,8 +32,8 @@
 | _id  | answerID created automatically autoincrement  |
 |  question_id | reference to id in Question table  |
 |  answer|  answer contain |
-| create_time | for ordering choices by time |
-## User_Answer
+| order | auto increment |
+## Answer
 |  Field |Description   |
 |---|---|
 | _id  | userAnswerID created automatically autoincrement  |
