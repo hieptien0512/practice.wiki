@@ -1,21 +1,22 @@
 # Summary
 Sign In Page is the page where users start logging in to use Survey Tool.
 
-![signinpage](https://user-images.githubusercontent.com/68257921/123043955-3c90d280-d423-11eb-99b2-75dc06fff450.png)
+![signinpage](https://user-images.githubusercontent.com/68257921/123359200-0e340400-d597-11eb-90be-a16c977e4dd5.png)
 
 ## Item List
 - Item-1: Email Field
 - Item-2: Password Field
-- Item-3: Sign In button
-- Item-4: Don't have an account button
-- Item-5: Survey tool logo
+- Item-3: Error Field
+- Item-4: Sign In button
+- Item-5: Don't have an account link
+- Item-6: Survey tool logo
 
 ## Operations
-- When users click on item 3:
-  - Item-1,2: The system check if value valid [Return](https://github.com/hieptien0512/practice/wiki/Sign-In-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-In-Page#throws)
 - When users click on item 4:
-  - Users will be redirected to Sign Up Page
+  - Item-1,2: The system check if value valid [Return](https://github.com/hieptien0512/practice/wiki/Sign-In-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Sign-In-Page#throws) and Item-3 show the error
 - When users click on item 5:
+  - Users will be redirected to Sign Up Page
+- When users click on item 6:
   - Users will be redirected to Landing Page
 
 # Technical Specifications
