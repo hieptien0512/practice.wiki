@@ -30,14 +30,14 @@
 |  Field |Description   |
 |---|---|
 | _id  | answerID created automatically autoincrement  |
-|  survey_id | reference to id in Survey_Question table  |
+|  survey_id | reference to id in Question table  |
 |  answer|  answer contain |
 | create_time | for order choice by time |
 ## User_Answer
 |  Field |Description   |
 |---|---|
 | _id  | userAnswerID created automatically autoincrement  |
-|  survey_question_id | reference to id in Survey_Question table  |
-|  survey_question_answer_id | reference to id in Survey_Question_answer table  |
+|  question_id | reference to id in Question table  |
+|  choice_id | reference to id in Choice table  |
 
 
