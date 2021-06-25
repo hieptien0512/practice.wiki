@@ -80,7 +80,7 @@ Sign Up Page is the page where new users can register a new account to use Surve
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
 | message    | String | A string that indicates a error message that the email was not registered                         |"Phone is invalid"|
 
-- Error-6: Email can not be more than 40 character
+- Error-6: Email can not be more than 50 character
 
   - Status code: 400
 
