@@ -29,11 +29,11 @@ Main page of Admin user role after logged in will show all survey info of that a
 - When users click on item 4:
   - Users will be redirected to survey detail view page.
 - When users click on item 5:
-  - Users will be redirected to Edit Survey Page.
+  - Users will be redirected to Edit Survey Page([Button status](https://github.com/hieptien0512/practice/wiki/Main-Page(Admin-role)#button-status)).
 - When users click on item 6:
-  - Users will change the survey status from open to close.
+  - Users will change the survey status from open to close([Button status](https://github.com/hieptien0512/practice/wiki/Main-Page(Admin-role)#button-status)).
 - When users click on item 7:
-  - Users will change the survey status from created to open.
+  - Users will change the survey status from created to open([Button status](https://github.com/hieptien0512/practice/wiki/Main-Page(Admin-role)#button-status)).
 
 # Technical Specifications
 
@@ -43,7 +43,13 @@ Main page of Admin user role after logged in will show all survey info of that a
 | Headers      | Variable  |
 |--------------|--------|
 | cookie        | $_SESSION['login'] | 
-* POST /Delete_Survey_Controller.php=?id
+* POST /Close_Survey_Controller.php=?id
+
+| Headers      | Variable  |
+|--------------|--------|
+| cookie        | $_SESSION['login'] | 
+
+* POST /Open_Survey_Controller.php=?id
 
 | Headers      | Variable  |
 |--------------|--------|
