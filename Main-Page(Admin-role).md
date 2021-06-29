@@ -61,6 +61,11 @@ Main page of Admin user role after logged in will show all survey info of that a
 |---------|------------------------------------|
 |Empty    | Return to login page               |
 
+|$_SESSION['login']->is_admin| Expectation response      |
+|---------|------------------------------------|
+|0    | Return to Main Page(User role)               |
+|1    | Load Main Page(Admin role)               |
+
 ## Button status
 |Button name| Button status      | Survey status |
 |------|-------------|---------------|
