@@ -2,4 +2,4 @@
   - [Sign Up Page](https://github.com/hieptien0512/practice/wiki/Sign-Up-Page)
   - [Sign In Page](https://github.com/hieptien0512/practice/wiki/Sign-In-Page)
   - [Main Page Admin](https://github.com/hieptien0512/practice/wiki/Main-Page(Admin-role))
-  - [Main Pgae User](https://github.com/hieptien0512/practice/wiki/Main-Page(User-Role))
+  - [Main Page User](https://github.com/hieptien0512/practice/wiki/Main-Page(User-Role))
