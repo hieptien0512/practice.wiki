@@ -21,9 +21,9 @@ Main page of Normal user role after logged in will show all survey with status o
   - When user click on logout button:
     - User will be log out and redirect to Sign In page.
 - When users click on item 3:
-  - Users will be redirected to Start Survey Page for start doing opened survey.
+  - Users will be redirected to Start Survey Page for start doing opened survey.[Button status](https://github.com/hieptien0512/practice/wiki/Main-Page(User-Role)#button-status)
 - When users click on item 4:
-  - Users will be redirected to Survey Result Page for view survey result after survey is close.
+  - Users will be redirected to Survey Result Page for view survey result after survey is close.[Button status](https://github.com/hieptien0512/practice/wiki/Main-Page(User-Role)#button-status)
 
 # Technical Specifications
 
