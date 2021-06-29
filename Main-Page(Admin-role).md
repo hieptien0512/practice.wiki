@@ -27,7 +27,8 @@ Main page of Admin user role after logged in will show all survey info of that a
 - When users click on item 3:
   - Users will be redirected to Create Survey Page for create new survey.
 - When users click on item 4:
-  - Users will be redirected to survey detail view page.
+  - If survey status is created or open, user will be redirected to view survey page.
+  - If survey status is close , user will be redirected to Survey result page.
 - When users click on item 5:
   - Users will be redirected to Edit Survey Page([Button status](https://github.com/hieptien0512/practice/wiki/Main-Page(Admin-role)#button-status)).
 - When users click on item 6:
@@ -75,5 +76,7 @@ Main page of Admin user role after logged in will show all survey info of that a
 |Close  | Disable      | Created/Close       |
 |Open  | Enable      | Created       |
 |Open  | Disable      | open/Close       |
+
+
 
 
