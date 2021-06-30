@@ -1,4 +1,4 @@
-![ERD](https://user-images.githubusercontent.com/68257921/123357649-20f90980-d594-11eb-9c7f-2152eab91d85.png)
+![ERD](https://user-images.githubusercontent.com/68257921/123915472-bdfbde00-d9aa-11eb-8607-cb2db831b8cd.png)
 
 
 # Collection
@@ -39,5 +39,7 @@
 | _id  | userAnswerID created automatically autoincrement  |
 |  question_id | reference to id in Question table  |
 |  choice_id | reference to id in Choice table  |
+|  user_id | reference to id in User table  |
+|  survey_id | reference to id in Survey table  |
 
 
