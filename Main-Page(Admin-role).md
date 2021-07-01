@@ -27,14 +27,14 @@ Main page of Admin user role after logged in will show all survey info of that a
   - Users will be redirected to Create Survey Page to create new survey.
 - When users click on item 5:
   - If survey status is created, user will be redirected to Edit Survey Page.
-  - If survey status is open/close , button will be disable.
+  - If survey status is opened/closed , button will be disable.
 - When users click on item 6:
   - If survey status is Created, item-6 will be the Open button
-  ![openButton](https://user-images.githubusercontent.com/68257921/123930262-c871a400-d9b9-11eb-9e15-14992bb04ec4.png) and system change survey status from created to opened status.
+  ![openButton](https://user-images.githubusercontent.com/68257921/123930262-c871a400-d9b9-11eb-9e15-14992bb04ec4.png) and system change survey status from created to opened status, admin can only see and click the Open button when survey status is Created.
   - If survey status is Open, item-6 will be the Close button
-  ![closeButton](https://user-images.githubusercontent.com/68257921/123930719-35853980-d9ba-11eb-84b5-52686bf4f1d0.png) and system change survey status from open to closed status.
+  ![closeButton](https://user-images.githubusercontent.com/68257921/123930719-35853980-d9ba-11eb-84b5-52686bf4f1d0.png) and system change survey status from open to closed status, admin can only see and click the Close button when survey status is Opened.
   - If survey status is Close, item-6 will be the Result button
-  ![resultButton](https://user-images.githubusercontent.com/68257921/123931075-7ed58900-d9ba-11eb-974b-6160f5e2625e.png) and redirect user to Survey Result Page
+  ![resultButton](https://user-images.githubusercontent.com/68257921/123931075-7ed58900-d9ba-11eb-974b-6160f5e2625e.png) and redirect user to Survey Result Page, admin can only see and click the Result button when survey status is Closed.
   - When user click on Open button or Close button:
     - An alert will ask to confirm change survey status. Click cancel for cancel change, click ok for confirm.
 
@@ -71,11 +71,13 @@ Main page of Admin user role after logged in will show all survey info of that a
 |Button name| Button status      | Survey status |
 |------|-------------|---------------|
 |Edit  | Enable      | Created       |
-|Edit  | Disable      | Open/Close       |
-|Close  | Enable      | Open       |
-|Close  | Disable      | Created/Close       |
+|Edit  | Disable      | Opened/Closed       |
+|Close  | Enable      | Opened       |
+|Close  | Disable      | Created/Closed       |
 |Open  | Enable      | Created       |
-|Open  | Disable      | open/Close       |
+|Open  | Disable      | Opened/Closed       |
+|Result  | Enable      | Closed       |
+
 
 
 
