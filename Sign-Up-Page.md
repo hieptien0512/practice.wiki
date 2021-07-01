@@ -43,7 +43,7 @@ Sign Up Page is the page where new users can register a new account to use Surve
  -----------|--------|----------------------|
  message    | String | "Duplicate email!"   |
 
-- Error-2: Email, name, phone, password is undefined
+- Error-2: Name, phone, password is empty
 
 | Parameters | Value  | Note                                                                                              | Example |
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
