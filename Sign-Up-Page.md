@@ -34,7 +34,7 @@ Sign Up Page is the page where new users can register a new account to use Surve
 | Add         | name       | String | Name of user         |
 | Add         | phone      | String | Phone number of user |
 # Returns
-- Returns success create user (password is hashed before record in to DB). 
+- Redirect user to landing page and user info will record to DB. 
 
 ## Throws
 - Error-1: Returns the error message if the email is duplicated.
