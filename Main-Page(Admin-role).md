@@ -48,17 +48,13 @@ Main page of Admin user role after logged in will show all survey info of that a
 | Headers      | Variable  |
 |--------------|--------|
 | cookie        | $_SESSION['login'] | 
-* POST /Close_Survey_Controller.php=?id
+* POST /Status_Survey_Controller.php
 
-| Headers      | Variable  |
+| Form Data      | Variable  |
 |--------------|--------|
-| cookie        | $_SESSION['login'] | 
+| id        | surveyId | 
+| status        | surveyStatus | 
 
-* POST /Open_Survey_Controller.php=?id
-
-| Headers      | Variable  |
-|--------------|--------|
-| cookie        | $_SESSION['login'] | 
 
 ## Checklist
 
@@ -69,7 +65,7 @@ Main page of Admin user role after logged in will show all survey info of that a
 |$_SESSION['login']->is_admin| Expectation response      |
 |---------|------------------------------------|
 |0    | Return to Main Page(User role)               |
-|1    | Load Main Page(Admin role)               |
+|1    | Return to Main Page(Admin role)               |
 
 ## Button status
 |Button name| Button status      | Survey status |
