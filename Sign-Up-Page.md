@@ -49,12 +49,6 @@ Sign Up Page is the page where new users can register a new account to use Surve
 |------------|--------|---------------------------------------------------------------------------------------------------|---------|
 | message    | String | A string that indicates a error message that the email was not registered                         |"Please enter all fields required: name, phone, email and password"|
 
-- Error-3: Email, name, phone not allow all white space or empty
-
-| Parameters | Value  | Note                                                                                              | Example |
-|------------|--------|---------------------------------------------------------------------------------------------------|---------|
-| message    | String | A string that indicates a error message that the email was not registered                         |"Name is empty"|
-
 - Error-4: Name can not be more than 40 character
 
 | Parameters | Value  | Note                                                                                              | Example |
