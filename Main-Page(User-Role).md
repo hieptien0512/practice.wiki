@@ -9,6 +9,7 @@ Main page of Normal user role after logged in will show all survey with status o
 - Item-2: User dropdown label
   - Dropdown show user's name and Logout button
 - Item-3: Start/Result survey button
+- Survey List sort by time created.
 
 ## Operations
 - When users click on item 1:
