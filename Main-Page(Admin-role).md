@@ -13,6 +13,7 @@ Main page of Admin user role after logged in will show all survey info of that a
 - Item-5: Edit survey button
 - Item-6: Change survey status or view result button
 - Item-7: Overflow scroll
+- Survey List sort by time created.
 
 ## Operations
 - When users click on item 1:
@@ -39,7 +40,7 @@ Main page of Admin user role after logged in will show all survey info of that a
     - An alert will ask to confirm change survey status. Click cancel for cancel change, click ok for confirm.
 
  ![alertBox](https://user-images.githubusercontent.com/68257921/123931896-22bf3480-d9bb-11eb-9c32-8500966a74e9.png)
-
+- Item-7 allow you to scrolldown to view more survey if available.
 # Technical Specifications
 
 ## Parameters of request
