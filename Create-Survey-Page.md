@@ -29,7 +29,7 @@ Create Survey Page is where Admin going to create new survey by fill out name of
   - When user click on logout button:
     - User will be log out and redirect to Sign In page.
 - When users click on item 8:
-  - Item-5, 6: system check if valid format [Return](), if not [Throws]() and Item-5 will show the error.
+  - Item-5, 6: system check if valid format [Return](https://github.com/hieptien0512/practice/wiki/Create-Survey-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Create-Survey-Page#throws) and Item-5 will show the error.
 
 # Technical Specifications
 
