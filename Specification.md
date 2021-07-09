@@ -4,4 +4,6 @@
   - [Main Page Admin](https://github.com/hieptien0512/practice/wiki/Main-Page(Admin-role))
   - [Main Page User](https://github.com/hieptien0512/practice/wiki/Main-Page(User-Role))
   - [Create Survey Page](https://github.com/hieptien0512/practice/wiki/Create-Survey-Page)
+  - [Create Question Page](https://github.com/hieptien0512/practice/wiki/Create-Question-Page)
+
 
