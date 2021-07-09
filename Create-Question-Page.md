@@ -39,10 +39,14 @@ Create Question Page is where Admin going to create question and choice for the 
   - Item-8 will be remove.
 - When users click on item 12:
   - That choice will be remove (Cannot delete last choice, each question must have 1 choice least).
+
+  ![alert](https://user-images.githubusercontent.com/68257921/125009334-941f7700-e08e-11eb-9155-57016b0521c5.png)
 - When users click on item 13:
   - Create more choice(item-11 and item-12) in that question card.
 - When users click on item 15:
   - Create new question card(item-8)
+
+  ![card](https://user-images.githubusercontent.com/68257921/125009122-1ce9e300-e08e-11eb-8ed3-115a0a0a51db.png)
 - When users click on item 16:
   - System will check all input field and [Return](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#throws) and Item-5 will show the error.
 
@@ -88,5 +92,5 @@ Create Question Page is where Admin going to create question and choice for the 
 ## Button status
 |Item| Button status      | Case |
 |------|-------------|---------------|
-|Item-12  | Enable      | Number of choice of each question more than 1       |
+|Item-12  | Enable      | Number of choice for each question more than 1       |
 
