@@ -38,7 +38,7 @@ Start survey page is where user can start to answer all question in that survey 
   - User only can choose multiple choice in multiple choice list.
 
 - When users click on item 12:
-  - System will check if all question has been answered and [Return](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#throws) and Item-13 will show the error.
+  - System will check if all question has been answered and [Return](https://github.com/hieptien0512/practice/wiki/Start-Survey-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Start_Survey-Page#throws) and Item-13 will show the error.
 
   ![errorShow](https://user-images.githubusercontent.com/68257921/125560729-43c098d5-32e9-401c-a58e-ffd347a3d496.png)
   ![errorShow](https://user-images.githubusercontent.com/68257921/125560842-eba87b29-fbdf-4ad2-83ed-6ee14eb09f17.png)
