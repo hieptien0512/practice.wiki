@@ -1,5 +1,5 @@
 # Summary
-Start survey page is where user can start to answer all question in that survey to finish that that survey.
+View survey page is where admin view survey detail after create survey or want to view that survey again but cannot edit it.
 ![viewSurvey](https://user-images.githubusercontent.com/68257921/125574266-fe3627f7-fa39-43e7-bd25-9f8a032c6f48.png)
 
 ## Item List
