@@ -8,3 +8,4 @@
   - [Create Survey Page](https://github.com/hieptien0512/practice/wiki/Create-Survey-Page)
   - [Create Question Page](https://github.com/hieptien0512/practice/wiki/Create-Question-Page)
   - [Start Survey Page](https://github.com/hieptien0512/practice/wiki/Start-Survey-Page)
+  - [View Survey Page](https://github.com/hieptien0512/practice/wiki/View-Survey-Page)
