@@ -37,9 +37,6 @@ View survey page is where admin view survey detail after create survey or want t
 * GET /controller/View_Survey_Controller.php?surveyId=
 * POST /controller/View_Survey_Controller.php?surveyId=
 
-# Returns
-- Survey detail with question and choice from DB
-
 ## Checklist
 |$_GET['surveyId']| Expectation response      |
 |---------|------------------------------------|
