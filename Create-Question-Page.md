@@ -1,53 +1,55 @@
 # Summary
 Create Question Page is where Admin going to create question and choice for the survey that they already input on the create survey page.
-![createQuestion](https://user-images.githubusercontent.com/68257921/124925831-0f4d4280-e027-11eb-9168-5ad62e206f91.png)
+![createQuestion](https://user-images.githubusercontent.com/68257921/125557171-f5b7130e-8cea-43af-b4f7-3b9feb0777ba.png)
 
 ## Item List
 - Item-1: Logo Survey Tool
-- Item-2, 3: Back page item
-- Item-4: This page item
-- Item-5: User dropdown label
+- Item-2: Back page item
+- Item-3: This page item
+- Item-4: User dropdown label
   - Dropdown show user's name and Logout button- Item-4: Phone Number Field
 
 ![dropdown](https://user-images.githubusercontent.com/68257921/123752375-ecae8180-d8e2-11eb-818f-81efe179ad8b.png)
 
-- Item-6: Survey name Field(Disabled)
-- Item-7: Survey description field(Disabled)
-- Item-8: Question card
-- Item-9: Delete question button
-- Item-10: Question content field
-- Item-11: Choice content field
-- Item-12: Delete choice button
-- Item-13: Add choice button
-- Item-14: Error show
+- Item-5: Survey name Field(Disabled)
+- Item-6: Survey description field(Disabled)
+- Item-7: Question card
+- Item-8: Delete question button
+- Item-9: Multiple choice question option
+- Item-10: Single choice question option
+- Item-11: Question content field
+- Item-12: Choice content field
+- Item-13: Delete choice button
+- Item-14: Add choice button
 - Item-15: Add new question button
-- Item-16: Save survey button
+- Item-16: Error show
+- Item-17: Save survey button
 
 
 ## Operations
 - When users click on item 1:
   - Users will be redirected to Main Page
-- When users click on item 2,3:
-  - Users will be redirected to back page(Main page and create survey page is the back page of this page)
-- When users click on item 5:
+- When users click on item 2:
+  - Users will be redirected to back page(Main page is the back page of this page)
+- When users click on item 4:
   - A dropdown will show user's name and Logout button.
 
   ![dropdown](https://user-images.githubusercontent.com/68257921/123752375-ecae8180-d8e2-11eb-818f-81efe179ad8b.png)
   - When user click on logout button:
     - User will be log out and redirect to Sign In page.
-- When users click on item 9:
-  - Item-8 will be remove.
-- When users click on item 12:
-  - That choice will be remove (Cannot delete last choice, each question must have 1 choice least).
+- When users click on item 8:
+  - Item-7 will be remove.
+- When users click on item 13:
+  - That choice will be remove (Cannot delete all choice, each question must have at least 1 choice).
 
   ![alert](https://user-images.githubusercontent.com/68257921/125009334-941f7700-e08e-11eb-9155-57016b0521c5.png)
-- When users click on item 13:
-  - Create more choice(item-11 and item-12) in that question card.
+- When users click on item 14:
+  - Create more choice(item-12 and item-13) in that question card.
 - When users click on item 15:
-  - Create new question card(item-8)
+  - Create new question card(item-7)
 
   ![card](https://user-images.githubusercontent.com/68257921/125009122-1ce9e300-e08e-11eb-8ed3-115a0a0a51db.png)
-- When users click on item 16:
+- When users click on item 17:
   - System will check all input field and [Return](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#throws) and Item-5 will show the error.
 
 
@@ -92,5 +94,5 @@ Create Question Page is where Admin going to create question and choice for the 
 ## Button status
 |Item| Button status      | Case |
 |------|-------------|---------------|
-|Item-12  | Enable      | Number of choice for each question more than 1       |
+|Item-13  | Enable      | Number of choice for each question more than 1       |
 
