@@ -50,7 +50,7 @@ Create Question Page is where Admin going to create question and choice for the 
 
   ![card](https://user-images.githubusercontent.com/68257921/125009122-1ce9e300-e08e-11eb-8ed3-115a0a0a51db.png)
 - When users click on item 17:
-  - System will check all input field and [Return](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#throws) and Item-5 will show the error.
+  - System will check all input field and [Return](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#returns), if not [Throws](https://github.com/hieptien0512/practice/wiki/Create-Question-Page#throws) and Item-16 will show the error.
 
 
 # Technical Specifications
@@ -65,7 +65,7 @@ Create Question Page is where Admin going to create question and choice for the 
 | Add         | choice   | String | choice content     |
 
 # Returns
-- New survey with question and choice inserted to DB and redirect user to main page
+- New survey with question and choice inserted to DB and redirect user to View Survey Page.
 
 ## Throws
 - Error-1: Returns the error message if Question content or choice content is blank.
