@@ -48,7 +48,6 @@ View survey page is where admin view survey detail after create survey or want t
 |$_SESSION['login']->is_admin| Expectation response      |
 |---------|------------------------------------|
 |Empty    | Return to login page               |
-|0    | Return to Main Page(User role)               |
-|1    | Display start survey page               |
+|id user with user role    | Return to Main Page(User role)               |
 
 
