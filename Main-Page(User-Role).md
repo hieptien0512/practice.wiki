@@ -41,10 +41,10 @@ Main page of Normal user role after logged in will show all survey with status o
 |---------|------------------------------------|
 |Empty    | Return to login page               |
 
-|$_SESSION['login']->is_admin| Expectation response      |
+|$_SESSION['login']| Expectation response      |
 |---------|------------------------------------|
-|0    | Load Main Page(User role)               |
-|1    | Load Main Page(Admin role)               |
+|id with user role    | Load Main Page(User role)               |
+|id with admin role    | Load Main Page(Admin role)               |
 
 ## Button status
 |Button name| Button status      | Survey status |
