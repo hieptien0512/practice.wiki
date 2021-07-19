@@ -60,7 +60,7 @@ Start survey page is where user can start to answer all question in that survey 
 - All answer for survey inserted in to DB and redirect user to main page.
 
 ## Throws
-- Error-1: Returns the error message if any question not answered
+- Error-1: Returns the error message if any question not answered or being changed by user.
 
  Parameters | Value  | Note                 |
  -----------|--------|----------------------|
@@ -74,10 +74,9 @@ Start survey page is where user can start to answer all question in that survey 
 
 -Invalid: surveyId not exist or survey status is created or closed
 
-|$_SESSION['login']->is_admin| Expectation response      |
+|$_SESSION['login']| Expectation response      |
 |---------|------------------------------------|
 |Empty    | Return to login page               |
-|1    | Return to Main Page(Admin role)               |
-|0    | Display start survey page               |
+|id with admin role    | Return to Main Page(Admin role)               |
 
 
