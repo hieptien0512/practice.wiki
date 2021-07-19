@@ -1,35 +1,40 @@
 # Summary
 Main page of Admin user role after logged in will show all survey info of that admin, you can create new survey, edit or change survey status to open or close.
 
-![mainpageadmin](https://user-images.githubusercontent.com/68257921/123929280-e25eb700-d9b8-11eb-9113-8f47ee780864.png)
+![mainpageadmin](https://user-images.githubusercontent.com/68257921/126129264-e3a9181f-d152-45c0-84db-29738d09d70d.png)
 ![dropdown](https://user-images.githubusercontent.com/68257921/123752375-ecae8180-d8e2-11eb-818f-81efe179ad8b.png)
 
 ## Item List
 - Item-1: Logo Survey Tool
-- Item-2: User dropdown label
+- Item-2: This page breadcrum
+- Item-3: User dropdown label
   - Dropdown show user's name and Logout button
-- Item-3: Create new survey button
-- Item-4: Status of the survey
-- Item-5: Edit survey button
-- Item-6: Change survey status or view result button
-- Item-7: Overflow scroll
-- Survey List sort by time created.
+- Item-4: Create new survey button
+- Item-5: Survey name href
+- Item-6: Status of the survey
+- Item-7: Edit survey button
+- Item-8: Change survey status or view result button
+- Item-9: Overflow scroll
+- Item-10: Pagination bar
+- Survey List sort by newest time created.
 
 ## Operations
 - When users click on item 1:
   - Users will be redirected to Main Page
-- When users click on item 2:
+- When users click on item 3:
   - A dropdown will show user's name and Logout button.
 
   ![dropdown](https://user-images.githubusercontent.com/68257921/123752375-ecae8180-d8e2-11eb-818f-81efe179ad8b.png)
   - When user click on logout button:
     - User will be log out and redirect to Sign In page.
-- When users click on item 3:
+- When users click on item 4:
   - Users will be redirected to Create Survey Page to create new survey.
 - When users click on item 5:
-  - If survey status is created, user will be redirected to Edit Survey Page.
+  - Users will be redirected to View survey detail page.
+- When users click on item 7:
+  - If survey status is created, user will be redirected to Edit Survey Page(Edit survey page is coming soon).
   - If survey status is opened/closed , button will be disable.
-- When users click on item 6:
+- When users click on item 8:
   - If survey status is Created, item-6 will be the Open button
   ![openButton](https://user-images.githubusercontent.com/68257921/123930262-c871a400-d9b9-11eb-9e15-14992bb04ec4.png) and system change survey status from created to opened status, admin can only see and click the Open button when survey status is Created.
   - If survey status is Open, item-6 will be the Close button
@@ -40,7 +45,9 @@ Main page of Admin user role after logged in will show all survey info of that a
     - An alert will ask to confirm change survey status. Click cancel for cancel change, click ok for confirm.
 
  ![alertBox](https://user-images.githubusercontent.com/68257921/123931896-22bf3480-d9bb-11eb-9c32-8500966a74e9.png)
-- Item-7 allow you to scrolldown to view more survey if available.
+- Item-9 allow you to scrolldown to view more survey if available.
+- When users click on item 8 number:
+  - User will be redirect to corresponding the page number.
 # Technical Specifications
 
 ## Parameters of request
