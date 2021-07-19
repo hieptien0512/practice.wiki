@@ -35,7 +35,7 @@ Main page of Admin user role after logged in will show all survey info of that a
   - If survey status is Open, item-6 will be the Close button
   ![closeButton](https://user-images.githubusercontent.com/68257921/123930719-35853980-d9ba-11eb-84b5-52686bf4f1d0.png) and system change survey status from open to closed status, admin can only see and click the Close button when survey status is Opened.
   - If survey status is Close, item-6 will be the Result button
-  ![resultButton](https://user-images.githubusercontent.com/68257921/123931075-7ed58900-d9ba-11eb-974b-6160f5e2625e.png) and redirect user to Survey Result Page, admin can only see and click the Result button when survey status is Closed.
+  ![resultButton](https://user-images.githubusercontent.com/68257921/123931075-7ed58900-d9ba-11eb-974b-6160f5e2625e.png) and redirect user to Survey Result Page(Result page is coming soon), admin can only see and click the Result button when survey status is Closed.
   - When user click on Open button or Close button:
     - An alert will ask to confirm change survey status. Click cancel for cancel change, click ok for confirm.
 
@@ -63,10 +63,10 @@ Main page of Admin user role after logged in will show all survey info of that a
 |---------|------------------------------------|
 |Empty    | Return to login page               |
 
-|$_SESSION['login']->is_admin| Expectation response      |
+|$_SESSION['login']| Expectation response      |
 |---------|------------------------------------|
-|0    | Return to Main Page(User role)               |
-|1    | Return to Main Page(Admin role)               |
+|id with user role    | Return to Main Page(User role)               |
+|id with admin role    | Return to Main Page(Admin role)               |
 
 ## Button status
 |Button name| Button status      | Survey status |
