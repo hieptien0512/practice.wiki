@@ -22,7 +22,7 @@ Main page of Normal user role after logged in will show all survey with status o
     - User will be log out and redirect to Sign In page.
 - When users click on item 3:
   - If survey status is Opened, item-3 will be the Start button ![startButton](https://user-images.githubusercontent.com/68257921/124054809-fb18ac80-da4c-11eb-8efb-4f0eb841aff6.png) and users will be redirected to Start Survey Page for start doing opened survey.[Button status](https://github.com/hieptien0512/practice/wiki/Main-Page(User-Role)#button-status)
-    - When user click Start button, system will check if that user already done the survey, redirect user to survey result page, if not redirect to Start survey page.
+    - When user click Start button, system will check if that user already done the survey, redirect user to survey result page(Result page is coming soon), if not redirect to Start survey page.
   - If survey status is Closed, item-3 will be the Result button ![resultButton](https://user-images.githubusercontent.com/68257921/124054980-4632bf80-da4d-11eb-9e11-b0f215c6fe39.png) and users will be redirected to Survey Result Page for viewing survey result.[Button status](https://github.com/hieptien0512/practice/wiki/Main-Page(User-Role)#button-status)
 
 
