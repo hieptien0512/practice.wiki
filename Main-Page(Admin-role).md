@@ -62,9 +62,6 @@ Main page of Admin user role after logged in will show all survey info of that a
 |$_SESSION['login']| Expectation response      |
 |---------|------------------------------------|
 |Empty    | Return to login page               |
-
-|$_SESSION['login']| Expectation response      |
-|---------|------------------------------------|
 |id with user role    | Return to Main Page(User role)               |
 |id with admin role    | Return to Main Page(Admin role)               |
 
