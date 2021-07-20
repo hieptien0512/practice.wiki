@@ -7,5 +7,6 @@
   - [Create Question Page](https://github.com/hieptien0512/practice/wiki/Create-Question-Page)
   - [Start Survey Page](https://github.com/hieptien0512/practice/wiki/Start-Survey-Page)
   - [View Survey Page](https://github.com/hieptien0512/practice/wiki/View-Survey-Page)
+  - [Survey Result Page](https://github.com/hieptien0512/practice/wiki/Survey-Result-Page)
 
 
